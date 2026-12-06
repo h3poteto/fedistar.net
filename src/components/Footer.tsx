@@ -70,7 +70,7 @@ const footer = () => {
         <FlexboxGrid justify="center" align="middle" style={{ height: 48 }}>
           <FlexboxGrid.Item style={{ textAlign: 'center' }}>
             <p>
-              &copy; 2023{' '}
+              &copy; 2023-2026{' '}
               <a href="https://pleroma.io/users/h3poteto" target="_blank" rel="noopener noreferrer">
                 Akira Fukushima
               </a>
