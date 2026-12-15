@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { FlexboxGrid, Footer } from 'rsuite'
 
 const footer = () => {
+  const currentYear = new Date().getFullYear()
   return (
     <>
       <Footer
@@ -70,7 +71,7 @@ const footer = () => {
         <FlexboxGrid justify="center" align="middle" style={{ height: 48 }}>
           <FlexboxGrid.Item style={{ textAlign: 'center' }}>
             <p>
-              &copy; 2023-2026{' '}
+              &copy; 2023-{currentYear}{' '}
               <a href="https://pleroma.io/users/h3poteto" target="_blank" rel="noopener noreferrer">
                 Akira Fukushima
               </a>
